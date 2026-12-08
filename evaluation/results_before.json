@@ -47,28 +47,16 @@
       }
     ]
   },
+  "vector_only_gated": {
+    "context_recall": 1.0,
+    "context_precision": 0.9074,
+    "abstention_rate": 1.0,
+    "leaked_unanswerables": []
+  },
   "pipeline": {
     "context_recall": 1.0,
-    "context_precision": 0.7593,
-    "abstention_rate": 0.6,
-    "leaked_unanswerables": [
-      {
-        "question": "Can TaskFlow connect to a Nintendo Switch or PlayStation?",
-        "leaked_ids": [
-          "faq-015"
-        ]
-      },
-      {
-        "question": "Can I change my billing currency from USD to EUR?",
-        "leaked_ids": [
-          "faq-025"
-        ]
-      }
-    ]
-  },
-  "generation": {
-    "citation_precision": 0.9444,
-    "generated_abstention_rate": 1.0,
-    "faithfulness": 1.0
+    "context_precision": 0.9074,
+    "abstention_rate": 1.0,
+    "leaked_unanswerables": []
   }
 }
